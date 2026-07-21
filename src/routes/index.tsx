@@ -75,13 +75,9 @@ function Home() {
       <WhyChoose />
       <HowItWorks />
       <Products />
-      <ItapFamily />
       <WhoIsItFor />
       <PortfolioDemo />
-      <CorporateSolutions />
-      <Comparison />
       <Testimonials />
-      <FAQ />
       <Contact />
       <Footer />
     </main>

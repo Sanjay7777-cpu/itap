@@ -9,14 +9,7 @@ const products = [
     gradient: "linear-gradient(135deg, #2563EB, #38BDF8)" },
   { icon: Gem, name: "iTap Metal Card", tag: "Premium", desc: "Aerospace-grade metal with laser-etched detail. A statement of intent.",
     gradient: "linear-gradient(135deg, #0F172A, #1E3A8A)" },
-  { icon: IdCard, name: "iTap PVC Card", tag: "Essential", desc: "Lightweight, affordable, and beautifully printed for teams of any size.",
-    gradient: "linear-gradient(135deg, #1D4ED8, #38BDF8)" },
-  { icon: Briefcase, name: "iTap Business Card", tag: "Classic", desc: "Traditional card format, extraordinary smart capability.",
-    gradient: "linear-gradient(135deg, #1E3A8A, #1D4ED8)" },
-  { icon: Ticket, name: "iTap Event Band", tag: "Events", desc: "Custom-branded bands for conferences, expos, and activations.",
-    gradient: "linear-gradient(135deg, #38BDF8, #2563EB)" },
-  { icon: Package, name: "iTap Corporate Kit", tag: "Enterprise", desc: "Everything your team needs — provisioned, branded, and centrally managed.",
-    gradient: "linear-gradient(135deg, #0F172A, #2563EB)" },
+ 
 ];
 
 export function Products() {
